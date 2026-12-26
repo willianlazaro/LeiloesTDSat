@@ -22,7 +22,7 @@ public class conectaDAO {
         
         try {
         
-                        conn = DriverManager.getConnection("jdbc:mysql://localhost/uc11?user=leiloes&password=leiloes123&serverTimezone=America/Sao_Paulo");
+                        conn = DriverManager.getConnection("jdbc:mysql://localhost/uc11?user=leiloes&password=leiloes123&serverTimezone=America/Sao_Paulo&useSSL=false&allowPublicKeyRetrieval=true");
             
         } catch (SQLException erro){
             JOptionPane.showMessageDialog(null, "Erro ConectaDAO" + erro.getMessage());
