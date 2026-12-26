@@ -1,3 +1,9 @@
+-- Cria o banco e o usuário usado pela aplicação (classe conectaDAO)
+CREATE DATABASE IF NOT EXISTS `uc11` DEFAULT CHARACTER SET utf8mb4;
+CREATE USER IF NOT EXISTS 'leiloes'@'localhost' IDENTIFIED BY 'leiloes123';
+GRANT ALL PRIVILEGES ON `uc11`.* TO 'leiloes'@'localhost';
+USE `uc11`;
+
 -- phpMyAdmin SQL Dump
 -- version 5.2.0
 -- https://www.phpmyadmin.net/
